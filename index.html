@@ -93,6 +93,7 @@
     <a href="#pro">PLP Pro</a>
     <a href="#download">Скачать</a>
     <a class="keep" href="app/" style="color:var(--lime)">Открыть</a>
+    <a class="keep" id="plpAcc" href="login.html">Войти</a>
   </nav>
 </header>
 
@@ -153,5 +154,9 @@
   <span>© PLP · Платон Прудник</span>
   <span><a href="privacy.html">Конфиденциальность</a> · <a href="terms.html">Условия</a> · <a href="mykey.html">PLP Seasons: мой ключ</a> · <a href="mailto:support@plp-shop.com">Поддержка</a></span>
 </footer>
+<script>
+// owner 07.12: signed in on this site (Google) - the header shows the account instead of «Войти»
+try { const a = JSON.parse(localStorage.getItem('plpAccount') || 'null'); if (a && a.name) document.getElementById('plpAcc').textContent = '@' + String(a.name).toLowerCase().replace(/ /g, '_'); } catch (e) {}
+</script>
 </body>
 </html>
